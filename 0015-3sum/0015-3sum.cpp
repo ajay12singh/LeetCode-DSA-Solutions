@@ -2,45 +2,59 @@ class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
 
-         sort(nums.begin(),nums.end());
+        sort(nums.begin() , nums.end());
 
-         int n = nums.size();
-         
-         vector<vector<int>> result;
+
+        vector<vector<int>> ans;
+        int p1 = 0 ;
         
-        for(int i = 0 ; i < n-2; i++){
+        int n = nums.size();
 
-            if(i > 0 && nums[i] == nums[i-1]) continue;
+        while(p1 < n-2){
 
-            int target = -(nums[i]);
-            int p1 = i+1;
-            int p2 = n-1;
-            while(p1<p2){
-
-                int sum = nums[p1]+nums[p2];
-
-                
-                if( sum ==  target){
-                        result.push_back({-target,nums[p1],nums[p2]});
-                
-
-                while(p1 < p2 &&  nums[p1]==nums[p1+1]){
-                    p1++;
-                    
-                }
-                while(p1 < p2 &&  nums[p2]==nums[p2-1]){
-                    p2--;
-                    
-                }
-
+            while(p1>0 && p1<n-2 && nums[p1] == nums[p1-1]){
                 p1++;
-                p2--;
+            }
+            
+
+            int p2 = p1+1;
+
+            int p3 = nums.size()-1;
+
+            while(p2<p3){
+
+                int sum = nums[p1]+nums[p2]+nums[p3];
+
+                if(sum == 0){
+                    ans.push_back({nums[p1],nums[p2],nums[p3]});
+                
+
+                while(p2<p3 && nums[p2] == nums[p2+1]){
+                    p2++;
+                }
+                while(p2<p3 && nums[p3] == nums[p3-1]){
+                    p3--;
+                } 
+
+                p2++;
+                p3--;
+
             }
 
-                else if ( sum > target ) p2--;
-                else p1++;
+            else if(sum > 0){
+                p3--;
+
             }
+
+            else{
+                p2++;
+            }
+            }
+
+            p1++;
         }
-          return result;
+        
+
+       return ans; 
     }
 };
