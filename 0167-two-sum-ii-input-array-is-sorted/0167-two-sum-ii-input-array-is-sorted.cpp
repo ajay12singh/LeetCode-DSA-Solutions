@@ -1,25 +1,33 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        int n = numbers.size();
-        int p1 = 0 ;
-        int p2 = n - 1;
-        vector<int> result ={-1,-1};
-        int sum = -1;
+
+        vector<int> ans(2);
+
+        int p1 = 0 ; 
+        int p2 = numbers.size() - 1;
+        
+
         while(p1<p2){
-             sum = numbers[p1]+numbers[p2];
-            if(sum  == target ) {
-                result[0] = p1+1;
-                result[1] = p2+1;
+
+            int sum = numbers[p1]+numbers[p2];
+
+            if(target == sum ){
+                ans[0] = p1+1;
+                ans[1] = p2+1;
                 break;
             }
-            else if( sum > target ){
+            else if(target < sum ){
                 p2--;
             }
-            else {
+            else{
                 p1++;
             }
+            
+
         }
-        return result;
+
+        return ans;
+        
     }
 };
