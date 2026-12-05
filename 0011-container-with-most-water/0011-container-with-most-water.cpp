@@ -1,24 +1,32 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-       
-       int area = INT_MIN;
 
-       int p1 = 0;
-       int p2 = height.size()-1;
+        int p1 = 0;
+        int p2 = height.size() - 1; 
 
-       while(p1<p2){
+        int ans = 0 ;
+        int maxi = INT_MIN;
 
-        area = max(area,abs((p2 - p1)*min(height[p1],height[p2])));
+        
 
-        if(height[p1]>height[p2]){
-            p2--;
+        while( p1 < p2 ){
+
+            if(height[p1]  < height[p2]){
+
+                ans = max(ans, height[p1]*(p2-p1));
+                p1++;
+            }
+            else {
+                ans = max( ans , height[p2] * (p2 - p1));
+                p2--;
+            }
+
+
+
         }
-        else {
-            p1++;
-        }
-       }
-       return area;
+
+        return ans;
         
     }
 };
