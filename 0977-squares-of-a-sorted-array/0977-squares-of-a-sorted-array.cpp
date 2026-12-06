@@ -2,24 +2,31 @@ class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
 
-        int p1 = 0;
-        int p2 = nums.size()-1;
-        vector<int> result(nums.size());
-        int k = nums.size()-1;
+        vector<int> res(nums.size() , 0);
 
-        while(p1<=p2){
+        int p1 = 0 ;
+        int p2 = nums.size() - 1; 
+         int i = 1;
 
-            if(abs(nums[p1])<abs(nums[p2])){
-                result[k] = nums[p2]*nums[p2];
+        while(p1 <= p2 ){
+
+            int x = nums[p1];
+            int y = nums[p2];
+           
+
+            if(abs(x) < abs(y)){
+                res[nums.size()-i] = y*y;
                 p2--;
+                i++;
             }
-            else {
-                result[k] = nums[p1]*nums[p1];
+            else{
+                res[nums.size() - i] = x*x;
                 p1++;
+                i++;
             }
-            k--;
-        }
+    
 
-      return result;  
+        }
+        return res;
     }
 };
