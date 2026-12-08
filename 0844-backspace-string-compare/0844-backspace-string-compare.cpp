@@ -1,37 +1,50 @@
 class Solution {
 public:
     bool backspaceCompare(string s, string t) {
+        int p1 = s.length() - 1;
+        int p2 = t.length() - 1;
 
-      vector<char> p;
-      vector<char> q;
+        while (p1 >= 0 || p2 >= 0) {
+            // Find the next valid character in s
+            int skip1 = 0;
+            while (p1 >= 0) {
+                if (s[p1] == '#') {
+                    skip1++;
+                    p1--;
+                } else if (skip1 > 0) {
+                    skip1--;
+                    p1--;
+                } else {
+                    break; // s[p1] is a valid, un-deleted character
+                }
+            }
 
-      for(int i = 0 ; i < s.length(); i++){
+            // Find the next valid character in t
+            int skip2 = 0;
+            while (p2 >= 0) {
+                if (t[p2] == '#') {
+                    skip2++;
+                    p2--;
+                } else if (skip2 > 0) {
+                    skip2--;
+                    p2--;
+                } else {
+                    break; // t[p2] is a valid, un-deleted character
+                }
+            }
 
-        if(s[i] != '#') p.push_back(s[i]);
-        else {
-            if(!p.empty()) p.pop_back();
+            // Compare the two valid characters
+            if (p1 >= 0 && p2 >= 0) {
+                if (s[p1] != t[p2]) return false;
+            } else if (p1 >= 0 || p2 >= 0) {
+                // One string still has valid characters while the other is exhausted
+                return false;
+            }
+
+            p1--;
+            p2--;
         }
-      }
 
-       for(int i = 0 ; i < t.length(); i++){
-
-        if(t[i] != '#') q.push_back(t[i]);
-        else {
-            if(!q.empty()) q.pop_back();
-        }
-      }
-
-
-      if(p.size() != q.size()) return false;
-      else{
-
-        for(int i = 0 ; i < p.size() ; i++){
-            if(p[i] != q[i]) return false ;
-        }
-
-      }
-
-      return true;
-        
+        return true;
     }
 };
