@@ -377,6 +377,7 @@
 | [0567-permutation-in-string](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0567-permutation-in-string) |
 | [0611-valid-triangle-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
 | [0763-partition-labels](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
+| [0844-backspace-string-compare](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [0925-long-pressed-name](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0925-long-pressed-name) |
@@ -403,6 +404,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0043-multiply-strings) |
+| [0844-backspace-string-compare](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 | [1094-car-pooling](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1094-car-pooling) |
 | [1646-get-maximum-in-generated-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1646-get-maximum-in-generated-array) |
 | [2460-apply-operations-to-an-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/2460-apply-operations-to-an-array) |
@@ -461,6 +463,7 @@
 | [0539-minimum-time-difference](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0539-minimum-time-difference) |
 | [0567-permutation-in-string](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
+| [0844-backspace-string-compare](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0880-decoded-string-at-index) |
 | [0925-long-pressed-name](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0925-long-pressed-name) |
 | [1002-find-common-characters](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1002-find-common-characters) |
@@ -506,6 +509,7 @@
 | [0496-next-greater-element-i](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0880-decoded-string-at-index) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
