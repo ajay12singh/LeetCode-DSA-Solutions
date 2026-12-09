@@ -1,28 +1,46 @@
 class Solution {
 public:
     vector<vector<int>> intervalIntersection(vector<vector<int>>& firstList, vector<vector<int>>& secondList) {
-        int p1 = 0;
-        int p2 = 0;
-        vector<vector<int>> result;
 
-        while (p1 < firstList.size() && p2 < secondList.size()) {
-            // Find the start and end of the intersection
-            int start = max(firstList[p1][0], secondList[p2][0]);
-            int end = min(firstList[p1][1], secondList[p2][1]);
 
-            // If it's a valid intersection, add it
-            if (start <= end) {
-                result.push_back({start, end});
+
+
+          int n = firstList.size() ;
+          int m = secondList.size() ; 
+             vector<vector<int>> ans;
+
+         
+         
+          int p1 = 0;
+          int p2 = 0;
+          int start = 0;
+          int end = 0;
+
+          while(p1 < n && p2 < m){
+
+            int start1 = firstList[p1][0];
+            int end1 = firstList[p1][1];
+            int start2 = secondList[p2][0];
+            int end2 = secondList[p2][1];
+            start = max(start1,start2);
+            end= min(end1 , end2);
+
+            if(start <= end ) {
+
+                ans.push_back({start,end});
+                
+            }
+         if(end1 < end2) {
+
+                p1++;
+
             }
 
-            // Move the pointer of the interval that finishes earlier
-            if (firstList[p1][1] < secondList[p2][1]) {
-                p1++;
-            } else {
+
+            else{
                 p2++;
             }
-        }
-
-        return result;
+          }
+        return ans;
     }
 };
