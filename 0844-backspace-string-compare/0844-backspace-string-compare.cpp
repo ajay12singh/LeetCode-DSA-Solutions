@@ -3,46 +3,33 @@ public:
     bool backspaceCompare(string s, string t) {
         int p1 = s.length() - 1;
         int p2 = t.length() - 1;
+        int count1 = 0, count2 = 0;
 
         while (p1 >= 0 || p2 >= 0) {
-            // Find the next valid character in s
-            int skip1 = 0;
-            while (p1 >= 0) {
-                if (s[p1] == '#') {
-                    skip1++;
-                    p1--;
-                } else if (skip1 > 0) {
-                    skip1--;
-                    p1--;
-                } else {
-                    break; // s[p1] is a valid, un-deleted character
+            // 1. Collect '#' permissions first
+            if (p1 >= 0 && s[p1] == '#') {
+                count1++;
+                p1--;
+            } else if (p2 >= 0 && t[p2] == '#') {
+                count2++;
+                p2--;
+            }
+            // 2. Spend "permission to ignore" before any comparison
+            else if (count1 > 0) {
+                count1--;
+                p1--;
+            } else if (count2 > 0) {
+                count2--;
+                p2--;
+            }
+            // 3. No '#' and no permissions left -> safe to compare!
+            else {
+                if (p1 < 0 || p2 < 0 || s[p1] != t[p2]) {
+                    return false;
                 }
+                p1--;
+                p2--;
             }
-
-            // Find the next valid character in t
-            int skip2 = 0;
-            while (p2 >= 0) {
-                if (t[p2] == '#') {
-                    skip2++;
-                    p2--;
-                } else if (skip2 > 0) {
-                    skip2--;
-                    p2--;
-                } else {
-                    break; // t[p2] is a valid, un-deleted character
-                }
-            }
-
-            // Compare the two valid characters
-            if (p1 >= 0 && p2 >= 0) {
-                if (s[p1] != t[p2]) return false;
-            } else if (p1 >= 0 || p2 >= 0) {
-                // One string still has valid characters while the other is exhausted
-                return false;
-            }
-
-            p1--;
-            p2--;
         }
 
         return true;
