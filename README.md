@@ -103,6 +103,7 @@
 | [1818-minimum-absolute-sum-difference](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1818-minimum-absolute-sum-difference) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1943-describe-the-painting](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1943-describe-the-painting) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -151,6 +152,7 @@
 | [1818-minimum-absolute-sum-difference](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1818-minimum-absolute-sum-difference) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1943-describe-the-painting](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1943-describe-the-painting) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -570,6 +572,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
