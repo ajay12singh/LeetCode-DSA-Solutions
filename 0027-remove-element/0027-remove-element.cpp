@@ -1,19 +1,25 @@
 class Solution {
 public:
     int removeElement(vector<int>& nums, int val) {
-        int n = nums.size();
-        int  p1 = 0;
-        int p2 = 0;
-        while (p2 < n ){
-            if(nums[p2] != val){
-                nums[p1] = nums[p2];
-                p1++;
-                
+        int i = 0;
+        int j = 0;
+
+        if(nums.size() == 1 && nums[0] != val) return nums.size();
+
+        while(j<nums.size()){
+            if(nums[i] == val && nums[j] != val){
+                swap(nums[i],nums[j]);
+                i++;
             }
-            
-                p2++;
-            
+            else if(nums[i] == val && nums[j] == val) {
+                j++;
+
+            }
+            else {
+                i++;
+                j++;
+            }
         }
-        return p1;
-            }
+        return i;
+    }
 };
