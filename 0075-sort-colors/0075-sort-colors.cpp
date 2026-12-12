@@ -1,25 +1,35 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        int i = 0;
-        int j = 0;
-        int k = nums.size()-1;
-        while(j<=k){
-            if(nums[j] == 2){
-                swap(nums[j], nums[k]);
-                k--;
-            }
-            else if ( nums[j] == 0){
-                swap(nums[j],nums[i]);
-                i++;
-                j++;
+
+         int p1 = 0;
+         int p2 = 0;
+         int p3 = nums.size() - 1;
+
+         while(p2<=p3){
+            int x = nums[p2];
+
+            if(x == 1) p2++;
+            else if(x == 0) {
+
+                
+            
+                    swap(nums[p1],nums[p2]);
+
+                    p1++;
+                    p2++;
+                
+
             }
             else{
+                int z = nums[p3];
                 
-                j++;
+                    swap(nums[p2],nums[p3]);
+                    p3--;
+                    
+                
             }
-        }
-
+         }
         
     }
 };
