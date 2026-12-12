@@ -575,6 +575,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Binary Indexed Tree
 |  |
@@ -588,4 +589,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
