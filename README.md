@@ -53,6 +53,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0713-subarray-product-less-than-k](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0739-daily-temperatures) |
@@ -148,6 +149,7 @@
 | [0539-minimum-time-difference](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0539-minimum-time-difference) |
 | [0561-array-partition](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0881-boats-to-save-people](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -221,6 +223,7 @@
 | ------- |
 | [0136-single-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Interactive
@@ -356,6 +359,7 @@
 | [0525-contiguous-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0567-permutation-in-string) |
+| [0645-set-mismatch](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0763-partition-labels](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 | [0904-fruit-into-baskets](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0930-binary-subarrays-with-sum) |
