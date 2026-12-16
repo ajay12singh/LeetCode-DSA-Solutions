@@ -26,6 +26,7 @@
 | [0152-maximum-product-subarray](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0218-the-skyline-problem](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
@@ -240,6 +241,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0367-valid-perfect-square) |
@@ -401,6 +403,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ajay12singh/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
