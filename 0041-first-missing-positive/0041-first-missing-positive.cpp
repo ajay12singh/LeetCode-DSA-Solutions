@@ -2,37 +2,23 @@ class Solution {
 public:
     int firstMissingPositive(vector<int>& nums) {
         int n = nums.size();
-        bool contains1 = false;
+        unordered_set<int> seen;
 
-        // Step 1: Check if 1 is present, and replace out-of-range elements (<= 0 or > n) with 1
-        for (int i = 0; i < n; i++) {
-            if (nums[i] == 1) {
-                contains1 = true;
-            }
-            if (nums[i] <= 0 || nums[i] > n) {
-                nums[i] = 1;
+        // 1. Insert only valid positive numbers in range [1, n]
+        for (int num : nums) {
+            if (num >= 1 && num <= n) {
+                seen.insert(num);
             }
         }
 
-        if (!contains1) return 1;
-
-        // Step 2: Use numbers as indices and mark visited indices as negative
-        for (int i = 0; i < n; i++) {
-            int val = abs(nums[i]);
-            int idx = val - 1;
-
-            if (nums[idx] < 0) continue;
-            nums[idx] *= -1;
-        }
-
-        // Step 3: First index with a positive value gives the missing positive (idx + 1)
-        for (int i = 0; i < n; i++) {
-            if (nums[i] > 0) {
-                return i + 1;
+        // 2. The first number from 1 to n not in the set is the answer
+        for (int i = 1; i <= n; i++) {
+            if (!seen.count(i)) {
+                return i;
             }
         }
 
-        // If all numbers from 1 to n are present
+        // 3. If all numbers 1..n are present, the answer is n + 1
         return n + 1;
     }
 };
