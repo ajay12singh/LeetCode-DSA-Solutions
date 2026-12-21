@@ -4,15 +4,16 @@ public:
         int n = arr.size();
         int threshold = n / 4;
 
-        for (int i = 0; i < n; ) {
-            int ub = upper_bound(arr.begin() + i, arr.end(), arr[i]) - arr.begin();
-            
-            if (ub - i > threshold) {
-                return arr[i];
+        // four sub parts of array end element 
+        int targets[] = {arr[0], arr[n / 4], arr[n / 2], arr[3 * n / 4]};
+
+        for (int target : targets) {
+            auto lb = lower_bound(arr.begin(), arr.end(), target);
+            auto ub = upper_bound(arr.begin(), arr.end(), target);
+
+            if (ub - lb > threshold) {
+                return target;
             }
-            
-           // jump direct to that next new ele 
-            i = ub;
         }
 
         return -1;
