@@ -1,24 +1,22 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        int low =1;
-        int high = x;
-        int ans;
+        if(x==1 || x==2) return 1;
+        if(x==0) return 0;
 
-        int mid ;
-        if(x==0 || x == 1 ) return x;
-
-        while (low<=high){
-            mid=low+(high-low)/2;
-            if(mid == x/mid) return mid;
-            else if(mid > x/mid) high = mid-1;
+        int l = 1;
+        int h = x;
+        int mid;
+        int ans=0;
+        while(l <= h ){
+            mid = l+(h-l)/2;
+            if(mid==x/mid) return mid;
+            else if(mid>x/mid) h = mid-1;
             else{
-                ans = mid;
-                 low=mid+1;
+                ans = max(ans,mid);
+                l = mid+1;
+            }
         }
-        
-        
-    }
-    return ans;
+        return ans;
     }
 };
