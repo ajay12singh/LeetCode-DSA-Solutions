@@ -2,23 +2,18 @@ class Solution {
 public:
     bool isPerfectSquare(int num) {
 
-        int low = 1;
-        int high = num;
-        int mid;
-       
-        
-        while ( low <= high ){
-            mid = low + (high - low)/2;
-           
-            if (num/mid == mid && num%mid==0) return true;
-           else  if(num/mid <  mid){
-                high = mid - 1;
-            }
-            else {
-                low = mid+1;
-            }
+        int l = 1;
+        int h = num;
+        long long int mid;
+        while(l <= h){
+            mid = l+(h-l)/2;
 
-        } 
-         return false;
+            long long x = mid*mid;
+
+            if(x == num) return true;
+            else if(mid<num/mid) l = mid+1;
+            else h = mid-1;
+        }
+        return false;
     }
 };
